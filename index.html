@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DueSoon: assignment deadline tracker</title>
+</head>
+<body>
+<main>
+  <h1>DueSoon</h1>
+  <p id="greet"></p>
+  <form id="form">
+    <input id="title" placeholder="Assignment name" aria-label="Assignment name" required>
+    <input id="date" type="date" aria-label="Due date" required>
+    <button>Add assignment</button>
+  </form>
+  <p id="summary" aria-live="polite"></p>
+  <progress id="bar" max="1" value="0" aria-label="Tasks completed"></progress>
+  <div id="filters" aria-label="Show"></div>
+  <ul id="list"></ul>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
